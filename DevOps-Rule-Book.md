@@ -6,5 +6,6 @@ These are the current rules for code submission and acceptance for the developme
 1. All pull requests should be reviewed by a member of the development team prior to merging.
 1. All pull requests should contain a copy of the results of the test suite (`test_results.pdf`) in the description
 1. Please check that all new files contain the GPL header
+1. If `example.m` has been modified, please check that the content / line numbers in `docs\user\example.rst` are still valid
 1. Merging can only be done after sign off from the reviewer, and no *major* additions should be made to the code before merging without additional review.
 1. To conform with trunk based development, merges should be made using the "Squash and Merge" or "Rebase and Merge" options, only.
