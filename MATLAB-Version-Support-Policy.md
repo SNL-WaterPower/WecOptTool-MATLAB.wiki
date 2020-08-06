@@ -4,4 +4,4 @@ For development (i.e. the code on the master branch) the coding team should ende
 
 At the point of publication of a WecOptTool release, the current MATLAB version in use will be documented. Community feedback will be sought to confirm compatibility with older MATLAB versions, and where compatibility can be improved with minor changes we will endeavour to make them. At the point of a new MATLAB version release, it will be tested to check compatibility with the latest WecOptTool release. If it is found to be incompatible, a minor point update to the WecOptTool release may be made to ensure compatibility, if no major WecOptTool release is planned in the near future. 
 
-The current version of MATLAB used for development is: **MATLAB 2020a (Update 1)** 
+The current version of MATLAB used for development is: **MATLAB 2020a (Update 4)** 
