@@ -9,3 +9,4 @@ These are the current rules for code submission and acceptance for the developme
 1. If `example.m` has been modified, please check that the content / line numbers in `docs\user\example.rst` are still valid
 1. Merging can only be done after sign off from the reviewer, and no *major* additions should be made to the code before merging without additional review.
 1. To conform with trunk based development, merges should be made using the "Squash and Merge" or "Rebase and Merge" options, only.
+1. When squashing and merging, please edit the automatically generated commit message to succinctly capture the most pertinent changes.
