@@ -1,6 +1,6 @@
 These are the current rules for code submission and acceptance for the development team. These rules are subject to change depending on the will of the programmers.
 
-1. Development follows a [trunk based development](https://trunkbaseddevelopment.com/) paradigm. No new development branches to be made in the main repository.
+1. Development follows a [trunk based development](https://trunkbaseddevelopment.com/) paradigm. No new development branches are to be made in the main repository.
 1. Updates (beyond very minor changes) should never be made directly to the main repository.
 1. All updates should be submitted via pull request.
 1. All pull requests should be reviewed by a member of the development team prior to merging.
